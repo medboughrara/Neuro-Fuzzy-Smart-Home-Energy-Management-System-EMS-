@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "hack",
+			"path": "."
+		},
+		{
+			"name": "the-weather-scraper-master",
+			"path": "../down/the-weather-scraper-master/the-weather-scraper-master"
+		}
+	],
+	"settings": {}
+}
